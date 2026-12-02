@@ -74,7 +74,7 @@ const renderExperience = (items, containerSelector = "#experience-list") => {
 
     const role = document.createElement("p");
     role.className = "experience-role";
-    role.textContent = item.role;
+    role.innerHTML = item.role;
     details.append(role);
 
     if (item.period || item.location) {
@@ -206,7 +206,7 @@ const renderPublications = (items) => {
         absBtn.textContent = "Abs";
         const abstractDiv = document.createElement("div");
         abstractDiv.className = "publication-abstract";
-        abstractDiv.textContent = item.abstract;
+        abstractDiv.innerHTML = item.abstract;
         absBtn.addEventListener("click", () => {
           const hidden = abstractDiv.style.display === "none" || !abstractDiv.style.display;
           abstractDiv.style.display = hidden ? "block" : "none";
@@ -359,6 +359,29 @@ content.links.forEach((link) => {
   p.append(a);
   portraitAddress.append(p);
 });
+
+const newsBlock = document.querySelector("#news-block");
+if (content.news && content.news.length) {
+  const newsList = document.querySelector("#news-list");
+  content.news.forEach(({ date, emoji, text }) => {
+    const li = document.createElement("li");
+    li.className = "news-item";
+    const dateEl = document.createElement("span");
+    dateEl.className = "news-date";
+    dateEl.textContent = date;
+    const emojiEl = document.createElement("span");
+    emojiEl.className = "news-emoji";
+    emojiEl.setAttribute("aria-hidden", "true");
+    emojiEl.textContent = emoji;
+    const textEl = document.createElement("span");
+    textEl.className = "news-text";
+    textEl.innerHTML = text;
+    li.append(dateEl, emojiEl, textEl);
+    newsList.append(li);
+  });
+} else {
+  newsBlock.remove();
+}
 
 if (content.contactEmails) {
   const contactEmails = document.querySelector("#contact-emails");

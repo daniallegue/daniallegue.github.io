@@ -9,12 +9,17 @@ window.siteContent = {
     alt: "Portrait of Daniel De Dios Allegue"
   },
   intro: [
-    "Hi, I'm Daniel 🌴! I am pursuing an MPhil in Advanced Computer Science at the University of Cambridge, where I focus on generative modelling and AI4Science supervised by <a href='https://www.cst.cam.ac.uk/people/pl219' target='_blank' rel='noreferrer'>Prof. Pietro Lió</a>. "
+    "Hi, I'm Daniel 🌴! I am pursuing an MPhil in Advanced Computer Science at the University of Cambridge, where I focus on generative modelling and AI4Science supervised by <a href='https://www.cst.cam.ac.uk/people/pl219' target='_blank' rel='noreferrer'>Prof. Pietro Liò</a>. "
   ],
   focusIntro: [
     "I am currently a research assistant at the <a href='https://trl-lab.github.io/' target='_blank' rel='noreferrer'>Table Representation Learning Lab</a> at CWI in Amsterdam, where I work on scalable and efficient architectures for Tabular Foundation Models (TFMs) supervised by <a href='https://www.madelonhulsebos.com' target='_blank' rel='noreferrer'>Dr. Madelon Hulsebos</a>.",
-    "Previosly, I graduated <em>cum laude</em> with a BSc in Computer Science and a bridging programme to Applied Mathematics from Delft University of Technology. I worked on model-based reinforcement learning (MBRL), world models and kernel methods for attention mechanisms supervised by <a href='https://fransoliehoek.net/' target='_blank' rel='noreferrer'>Prof. Frans Oliehoek</a>.",
+    "Previosly, I graduated <strong><em>cum laude</em></strong> with a BSc in Computer Science and a bridging programme to Applied Mathematics from Delft University of Technology. I worked on model-based reinforcement learning (MBRL), world models and kernel methods for attention mechanisms supervised by <a href='https://fransoliehoek.net/' target='_blank' rel='noreferrer'>Prof. Frans Oliehoek</a>.",
     "On the industry side, I have interned at Google <img src='assets/google-logo.jpg' alt='Google' style='height:1.1em;vertical-align:middle;margin:0 2px;border-radius:2px;'>on the <em>Video AI Mobile Team</em> for Google Meet where I worked on audio processing and Bluetooth integration, and at Lufthansa Group <img src='assets/lufthansa.png' alt='Lufthansa Group' style='height:1.1em;vertical-align:middle;margin:0 2px;border-radius:2px;'>, where I worked on Natural Language Processing (NLP) to process complex grant documents.",
+  ],
+  news: [
+    { date: "Dec 2026", emoji: "🥐", text: "Heading to Paris to present TSA at the <a href='https://lennartpurucker.github.io/tabular-relational-ellis/' target='_blank' rel='noreferrer'>AI for Tabular &amp; Relational Data</a> session of the ELLIS UnConference on 8 December!" },
+    { date: "Dec 2026", emoji: "📄", text: "Our new preprint on Tabular Selective Attention is out!" },
+    { date: "Oct 2026", emoji: "🎓", text: "Joined the University of Cambridge to pursue my MPhil in Advanced Computer Science." }
   ],
   // focusAreasIntro: "Some of my research interests and contributions:",
   // focusAreasOutro: "I am also broadly interested in <em>AI4Science</em>, protein design, and generative models for structured data.",
@@ -37,16 +42,17 @@ window.siteContent = {
       company: "University of Cambridge",
       href: "https://example.com",
       logo: { src: "assets/cambridge.png", alt: "University of Cambridge logo" },
-      role: "MPhil Advanced Computer Science (Fitzwilliam College)"
+      role: "MPhil Advanced Computer Science",
+      description: "Coursework: Probabilistic ML, Information Theory, Advanced RL, Theory of Deep Learning"
       // period: "Month Year – Month Year",
       // location: "Cambridge, United Kingdom",
-      // description: "Short description of your responsibilities and what you worked on."
     },
     {
       company: "KTH Royal Institute of Technology",
       href: "https://example.com",
       logo: { src: "assets/kth.jpg", alt: "KTH logo", size: "80%" },
-      role: "Exchange Student in Applied Mathematics"
+      role: "Exchange Student in Applied Mathematics",
+      description: "Coursework (all postgrad): Probability Theory, Reinforcement Learning, Stochastic Simulation"
       // period: "Month Year – Month Year",
       // location: "City, Country",
       // description: "Short description of your responsibilities and what you worked on."
@@ -55,7 +61,8 @@ window.siteContent = {
       company: "Delft University of Technology",
       href: "https://example.com",
       logo: { src: "assets/tudelft.png", alt: "Delft University of Technology logo" },
-      role: "BSc Computer Science + Applied Maths (Cum Laude)"
+      role: "BSc Computer Science + Applied Maths (<strong><em>Cum Laude</em></strong>)",
+      description: "Coursework: ML, Probability and Stats, Quantum Computing, Measure Theory, PDEs, OOP..."
       // period: "Month Year – Month Year",
       // location: "City, Country",
       // description: "Short description of your responsibilities and what you worked on."
@@ -67,7 +74,7 @@ window.siteContent = {
       href: "https://example.com",
       logo: { src: "assets/cwi.png", alt: "CWI logo", size: "75%" },
       role: "Research Assistant",
-      period: "Nov 2025 - Present",
+      period: "Oct 2025 - Nov 2026",
       location: "Amsterdam, Netherlands",
       description: "Tabular Foundation Models (TFMs)"
     },
@@ -115,8 +122,9 @@ window.siteContent = {
         { name: "Madelon Hulsebos" }
       ],
       note: "*Equal contribution",
-      venue: "Under Review",
-      year: "2026"
+      venue: "AI for Tabular & Relational Data @ ELLIS UnConference, Under Review",
+      year: "2026",
+      abstract: "Tabular foundation models (TFMs) predict each test row by attending over a context of labelled training rows, so a prediction is only as good as the rows attention averages over. Existing context curation either sharpens attention with a temperature, which we prove faces an inherent trade-off, or retrieves nearest neighbours, which uses row similarity as a proxy for attention. We propose <strong>Tabular Selective Attention (TSA)</strong>, a model-agnostic mechanism that learns a non-negative score for each test/training-row pair, reshaping attention to favour all informative rows. TSA outperforms existing curation methods on TabArena across TabICLv2 and TabDPT, and its scores can prune uninformative rows to speed up inference while largely preserving accuracy."
     },
     {
       title: "Scaling Transformer Based World Models with Learnable Structural Kernels",

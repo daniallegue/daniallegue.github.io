@@ -216,7 +216,55 @@ blockquote p {
   text-decoration: underline;
 }
 
+.news-block {
+  /* own formatting context: sits beside the floated profile, never under it */
+  display: flow-root;
+  margin-top: 1.75rem;
+  margin-right: 1rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--global-divider-color);
+}
+
+.news-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.news-item {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.news-date {
+  flex-shrink: 0;
+  min-width: 4.25rem;
+  font-family: var(--global-sans-font);
+  font-size: 0.78rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--global-text-color-faint);
+}
+
+.news-emoji {
+  flex-shrink: 0;
+}
+
+.news-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.news-text a {
+  color: var(--global-theme-color);
+}
+
 .contact-block {
+  display: flow-root;
   margin-top: 1.75rem;
   padding-left: 0.75rem;
   border-left: 2px solid var(--global-divider-color);
@@ -436,6 +484,12 @@ html {
 .experience-description {
   font-size: 0.93rem;
   margin-top: 0.3rem !important;
+}
+
+#education-list .experience-description {
+  font-family: var(--global-sans-font);
+  font-size: 0.82rem;
+  color: var(--global-text-color-light);
 }
 
 .publication-item {
