@@ -18,7 +18,7 @@ window.siteContent = {
   ],
   news: [
     { date: "Dec 2026", emoji: "🥐", text: "Heading to Paris to present TSA at the <a href='https://lennartpurucker.github.io/tabular-relational-ellis/' target='_blank' rel='noreferrer'>AI for Tabular &amp; Relational Data</a> session of the ELLIS UnConference on 8 December!" },
-    { date: "Dec 2026", emoji: "📄", text: "Our new preprint on Tabular Selective Attention is out!" },
+    { date: "Dec 2026", emoji: "📄", text: "Our new preprint on <a href='https://arxiv.org/abs/2612.02222' target='_blank' rel='noreferrer'>Tabular Selective Attention</a> is out!" },
     { date: "Oct 2026", emoji: "🎓", text: "Joined the University of Cambridge to pursue my MPhil in Advanced Computer Science." }
   ],
   // focusAreasIntro: "Some of my research interests and contributions:",
@@ -110,6 +110,7 @@ window.siteContent = {
     {
       title: "Tabular Selective Attention",
       meta: "Publication",
+      href: "https://arxiv.org/abs/2612.02222",
       image: {
         src: "assets/tsa.png",
         alt: "Diagram for Tabular Selective Attention"
@@ -124,7 +125,12 @@ window.siteContent = {
       note: "*Equal contribution",
       venue: "AI for Tabular & Relational Data @ ELLIS UnConference, Under Review",
       year: "2026",
-      abstract: "Tabular foundation models (TFMs) predict each test row by attending over a context of labelled training rows, so a prediction is only as good as the rows attention averages over. Existing context curation either sharpens attention with a temperature, which we prove faces an inherent trade-off, or retrieves nearest neighbours, which uses row similarity as a proxy for attention. We propose <strong>Tabular Selective Attention (TSA)</strong>, a model-agnostic mechanism that learns a non-negative score for each test/training-row pair, reshaping attention to favour all informative rows. TSA outperforms existing curation methods on TabArena across TabICLv2 and TabDPT, and its scores can prune uninformative rows to speed up inference while largely preserving accuracy."
+      abstract: "Tabular foundation models (TFMs) predict each test row by attending over a context of labelled training rows, so a prediction is only as good as the rows attention averages over. Existing context curation either sharpens attention with a temperature, which we prove faces an inherent trade-off, or retrieves nearest neighbours, which uses row similarity as a proxy for attention. We propose <strong>Tabular Selective Attention (TSA)</strong>, a model-agnostic mechanism that learns a non-negative score for each test/training-row pair, reshaping attention to favour all informative rows. TSA outperforms existing curation methods on TabArena across TabICLv2 and TabDPT, and its scores can prune uninformative rows to speed up inference while largely preserving accuracy.",
+      links: [
+        { label: "ABS", href: "https://arxiv.org/abs/2612.02222" },
+        { label: "ARXIV", href: "https://arxiv.org/abs/2612.02222" },
+        { label: "PDF", href: "https://arxiv.org/pdf/2612.02222" }
+      ]
     },
     {
       title: "Scaling Transformer Based World Models with Learnable Structural Kernels",
