@@ -9,7 +9,7 @@ window.siteContent = {
     alt: "Portrait of Daniel De Dios Allegue"
   },
   intro: [
-    "Hi, I'm Daniel 🌴! I am pursuing an MPhil in Advanced Computer Science at the University of Cambridge, where I focus on generative modelling and AI4Science supervised by <a href='https://www.cst.cam.ac.uk/people/pl219' target='_blank' rel='noreferrer'>Prof. Pietro Liò</a>. "
+    "Hi, I'm Daniel 🌴! I am pursuing an MPhil in Advanced Computer Science at the University of Cambridge, where I focus on generative modelling and AI4Science supervised by <a href='https://www.cst.cam.ac.uk/people/pl219' target='_blank' rel='noreferrer'>Prof. Pietro Liò</a>. I am also a <a href='https://www.fundaciontelefonica.com/becas/' target='_blank' rel='noreferrer'>Fundación Telefónica Scholar</a>!"
   ],
   focusIntro: [
     "I am currently a research assistant at the <a href='https://trl-lab.github.io/' target='_blank' rel='noreferrer'>Table Representation Learning Lab</a> at CWI in Amsterdam, where I work on scalable and efficient architectures for Tabular Foundation Models (TFMs) supervised by <a href='https://www.madelonhulsebos.com' target='_blank' rel='noreferrer'>Dr. Madelon Hulsebos</a>.",
