@@ -12,12 +12,12 @@ window.siteContent = {
     "Hi, I'm Daniel 🌴! I am pursuing an MPhil in Advanced Computer Science at the University of Cambridge, where I focus on generative modelling and AI4Science supervised by <a href='https://www.cst.cam.ac.uk/people/pl219' target='_blank' rel='noreferrer'>Prof. Pietro Liò</a>. I am also a <a href='https://www.fundaciontelefonica.com/becas/' target='_blank' rel='noreferrer'>Fundación Telefónica Scholar</a>!"
   ],
   focusIntro: [
-    "I am currently a research assistant at the <a href='https://trl-lab.github.io/' target='_blank' rel='noreferrer'>Table Representation Learning Lab</a> at CWI in Amsterdam, where I work on scalable and efficient architectures for Tabular Foundation Models (TFMs) supervised by <a href='https://www.madelonhulsebos.com' target='_blank' rel='noreferrer'>Dr. Madelon Hulsebos</a>.",
+    "I was recently a research assistant at the <a href='https://trl-lab.github.io/' target='_blank' rel='noreferrer'>Table Representation Learning Lab</a> at CWI in Amsterdam, where I work on scalable and efficient architectures for Tabular Foundation Models (TFMs) supervised by <a href='https://www.madelonhulsebos.com' target='_blank' rel='noreferrer'>Dr. Madelon Hulsebos</a>.",
     "Previosly, I graduated <strong><em>cum laude</em></strong> with a BSc in Computer Science and a bridging programme to Applied Mathematics from Delft University of Technology. I worked on model-based reinforcement learning (MBRL), world models and kernel methods for attention mechanisms supervised by <a href='https://fransoliehoek.net/' target='_blank' rel='noreferrer'>Prof. Frans Oliehoek</a>.",
     "On the industry side, I have interned at Google <img src='assets/google-logo.jpg' alt='Google' style='height:1.1em;vertical-align:middle;margin:0 2px;border-radius:2px;'>on the <em>Video AI Mobile Team</em> for Google Meet where I worked on audio processing and Bluetooth integration, and at Lufthansa Group <img src='assets/lufthansa.png' alt='Lufthansa Group' style='height:1.1em;vertical-align:middle;margin:0 2px;border-radius:2px;'>, where I worked on Natural Language Processing (NLP) to process complex grant documents.",
   ],
   news: [
-    { date: "Dec 2026", emoji: "🥐", text: "Heading to Paris to present TSA at the <a href='https://lennartpurucker.github.io/tabular-relational-ellis/' target='_blank' rel='noreferrer'>AI for Tabular &amp; Relational Data</a> session of the ELLIS UnConference on 8 December!" },
+    { date: "Dec 2026", emoji: "🥐", text: "Heading to Paris to present <a href='https://daniallegue.github.io/TSA/' target='_blank' rel='noreferrer'>TSA</a> at the <a href='https://lennartpurucker.github.io/tabular-relational-ellis/' target='_blank' rel='noreferrer'>AI for Tabular &amp; Relational Data</a> session of the ELLIS UnConference on 8 December!" },
     { date: "Dec 2026", emoji: "📄", text: "Our new preprint on <a href='https://arxiv.org/abs/2612.02222' target='_blank' rel='noreferrer'>Tabular Selective Attention</a> is out!" },
     { date: "Oct 2026", emoji: "🎓", text: "Joined the University of Cambridge to pursue my MPhil in Advanced Computer Science." }
   ],
@@ -129,7 +129,8 @@ window.siteContent = {
       links: [
         { label: "ABS", href: "https://arxiv.org/abs/2612.02222" },
         { label: "ARXIV", href: "https://arxiv.org/abs/2612.02222" },
-        { label: "PDF", href: "https://arxiv.org/pdf/2612.02222" }
+        { label: "PDF", href: "https://arxiv.org/pdf/2612.02222" },
+        { label: "PAGE", href: "https://daniallegue.github.io/TSA/" }
       ]
     },
     {
